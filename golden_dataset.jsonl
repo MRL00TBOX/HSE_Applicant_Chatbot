@@ -1,0 +1,50 @@
+{"question": "When does the admission campaign officially start?", "context": "The admission campaign officially begins on June 20.", "answer": "It starts on June 20."}
+{"question": "What is the deadline for BVI applicants to submit their original certificate?", "context": "Applicants applying without entrance examinations (BVI) must submit their original education certificate no later than 12:00 (Moscow time) on July 28.", "answer": "By July 28 at 12:00 (Moscow time)."}
+{"question": "Until when can general competition applicants submit documents?", "context": "general competition based on USE (Unified State Exam) scores must submit their documents by August 3 at 12:00", "answer": "By August 3 at 12:00 (Moscow time)."}
+{"question": "What is the time zone for the document submission deadline?", "context": "12:00 (Moscow time)", "answer": "Moscow time."}
+{"question": "When is the deadline for commercial students to sign contracts?", "context": "Commercial (fee-paying) students must sign their contracts and submit documents by August 15.", "answer": "By August 15."}
+{"question": "Do fee-paying students have the same deadline as budget students?", "context": "Commercial (fee-paying) students must sign their contracts and submit documents by August 15.", "answer": "No, commercial students must submit by August 15."}
+{"question": "Who must submit documents by August 3?", "context": "Applicants participating in the general competition based on USE (Unified State Exam) scores must submit their documents by August 3", "answer": "Applicants in the general competition."}
+{"question": "Who must submit documents by July 28?", "context": "Applicants applying without entrance examinations (BVI) must submit their original education certificate no later than 12:00 (Moscow time) on July 28.", "answer": "BVI applicants."}
+{"question": "What is the minimum math score for Software Engineering?", "context": "For admission to the 'Software Engineering' program, the minimum scores are: Mathematics - 75", "answer": "The minimum is 75."}
+{"question": "What is the minimum informatics score for Software Engineering?", "context": "Informatics - 75", "answer": "The minimum is 75."}
+{"question": "What is the minimum Russian language score for Software Engineering?", "context": "Russian Language - 60", "answer": "The minimum is 60."}
+{"question": "What is the minimum math score for Data Analysis?", "context": "For 'Data Analysis', the minimums are: Mathematics - 80", "answer": "The minimum is 80."}
+{"question": "What is the minimum informatics score for Data Analysis?", "context": "Informatics - 80", "answer": "The minimum is 80."}
+{"question": "What is the minimum Russian score for Data Analysis?", "context": "Russian Language - 65", "answer": "The minimum is 65."}
+{"question": "What exams are required for Economics?", "context": "For the 'Economics' program, applicants need: Mathematics - 75, Social Studies - 75, Russian Language - 60.", "answer": "Mathematics, Social Studies, and Russian Language."}
+{"question": "What is the minimum Social Studies score for Economics?", "context": "Social Studies - 75", "answer": "The minimum is 75."}
+{"question": "What is the minimum math score for Economics?", "context": "Mathematics - 75", "answer": "The minimum is 75."}
+{"question": "What is the minimum literature score for Design?", "context": "For 'Design', a creative portfolio is required, and the minimum literature score is 65.", "answer": "The minimum is 65."}
+{"question": "Is a portfolio required for Design?", "context": "For 'Design', a creative portfolio is required", "answer": "Yes, a creative portfolio is required."}
+{"question": "Which program requires an 80 in Mathematics?", "context": "For 'Data Analysis', the minimums are: Mathematics - 80", "answer": "The Data Analysis program."}
+{"question": "How many total places are there for Data Analysis?", "context": "Program: Data Analysis | Total places: 50", "answer": "There are 50 total places."}
+{"question": "How many special quota places for Data Analysis?", "context": "Program: Data Analysis | Total places: 50 | General competition: 35 | Special quota: 5", "answer": "5 places."}
+{"question": "How many targeted quota places for Data Analysis?", "context": "Targeted quota: 10.", "answer": "10 places."}
+{"question": "How many total places are there for Software Engineering?", "context": "Program: Software Engineering | Total places: 80", "answer": "There are 80 total places."}
+{"question": "How many general competition places for Software Engineering?", "context": "Program: Software Engineering | Total places: 80 | General competition: 60", "answer": "60 places."}
+{"question": "How many special quota places for Software Engineering?", "context": "Special quota: 10", "answer": "10 places."}
+{"question": "What percentage of places is the Separate Quota?", "context": "The Separate Quota (for children of military personnel) comprises 10% of total budget places", "answer": "10% of total budget places."}
+{"question": "Who is eligible for the Separate Quota?", "context": "The Separate Quota (for children of military personnel)", "answer": "Children of military personnel."}
+{"question": "Do VSOSh winners need to confirm their status with USE scores?", "context": "Winners of the All-Russian Olympiad of Schoolchildren (VSOSh) are admitted without exams (BVI) without the need to confirm their status with USE scores.", "answer": "No, they do not need to confirm."}
+{"question": "Do Level 1 university olympiad winners need USE scores?", "context": "Winners of Level 1 university olympiads must confirm their BVI right by scoring at least 75 points in the core USE subject.", "answer": "Yes, they need at least 75 points in the core subject."}
+{"question": "What score is needed to confirm a Level 1 olympiad?", "context": "scoring at least 75 points in the core USE subject.", "answer": "At least 75 points."}
+{"question": "What is the core subject for confirming an olympiad for Software Engineering?", "context": "The core subject for Software Engineering is Informatics.", "answer": "Informatics."}
+{"question": "Does a VSOSh winner need 75 points?", "context": "Winners of the All-Russian Olympiad of Schoolchildren (VSOSh) are admitted without exams (BVI) without the need to confirm their status", "answer": "No, they are exempt from confirmation."}
+{"question": "Which olympiad grants BVI without confirmation?", "context": "Winners of the All-Russian Olympiad of Schoolchildren (VSOSh) are admitted without exams", "answer": "The All-Russian Olympiad of Schoolchildren (VSOSh)."}
+{"question": "What is the maximum number of extra points for individual achievements?", "context": "Applicants can earn up to 10 extra points for individual achievements.", "answer": "Up to 10 points."}
+{"question": "How many points does a high school medal give?", "context": "A high school medal with honors grants 3 extra points.", "answer": "3 points."}
+{"question": "How many points for a gold GTO badge?", "context": "A gold GTO badge provides 2 extra points.", "answer": "2 points."}
+{"question": "How many hours of volunteering are required for extra points?", "context": "Volunteering experience (minimum 100 hours) gives 1 extra point.", "answer": "A minimum of 100 hours."}
+{"question": "How many points does volunteering give?", "context": "Volunteering experience (minimum 100 hours) gives 1 extra point.", "answer": "1 point."}
+{"question": "What is the maximum score for the final essay?", "context": "The final essay is evaluated for a maximum of 5 points.", "answer": "A maximum of 5 points."}
+{"question": "Who is eligible for a dormitory?", "context": "Dormitory places are provided to non-resident students living beyond the 8th zone of the Moscow railway.", "answer": "Non-residents living beyond the 8th zone of the Moscow railway."}
+{"question": "Who gets priority for dormitories?", "context": "Priority is given to BVI students and special quota beneficiaries.", "answer": "BVI students and special quota beneficiaries."}
+{"question": "How are dormitories assigned to general competition students?", "context": "General competition students receive dormitory places based on their ranking score.", "answer": "Based on their ranking score."}
+{"question": "Do commercial students get dormitories?", "context": "Commercial students are not guaranteed a dormitory but can use the alternative housing program", "answer": "No guarantee, but they can use the alternative housing program."}
+{"question": "What discount do you get if you are in the top 10% of the commercial ranking?", "context": "A score within the top 10% of the commercial ranking grants a 70% discount.", "answer": "A 70% discount."}
+{"question": "What discount do you get for being in the top 25%?", "context": "A score within the top 25% grants a 50% discount.", "answer": "A 50% discount."}
+{"question": "What grades are required to keep the discount in the second year?", "context": "To maintain the discount in the second year, a student must not have any academic debts and must study with grades of 'Good' and 'Excellent'.", "answer": "Grades of 'Good' and 'Excellent'."}
+{"question": "Can you have academic debts and keep the discount?", "context": "To maintain the discount in the second year, a student must not have any academic debts", "answer": "No, you must not have any academic debts."}
+{"question": "To how many programs can I submit the Consent to Enrollment at once?", "context": "A student can submit the consent to only one educational program at a time.", "answer": "Only one program at a time."}
+{"question": "How many times can I change my consent?", "context": "Changing the consent is allowed no more than two times during the entire admission campaign.", "answer": "No more than two times."}
